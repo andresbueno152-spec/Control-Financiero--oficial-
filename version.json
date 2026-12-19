@@ -1,10 +1,10 @@
 {
-  "version": "2.4.5",
+  "version": "2.5.0",
   "canal": "beta",
-  "actualizacionDisponible": false,
+  "actualizacionDisponible": true,
   "obligatoria": false,
-  "titulo": "Nueva actualización disponible",
-  "descripcion": "Mejoras de conectividad, seguridad, privacidad y transparencia.",
+  "titulo": "¡Nueva actualización disponible!",
+  "descripcion": "Control Financiero 2.5 está en preparación. Esta es una simulación de actualización.",
   "url": "",
   "sha256": "",
   "fecha": "2026-12-19"
