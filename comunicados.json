@@ -1,8 +1,11 @@
 {
-  "activo": true,
-  "id": "CF-002",
-  "titulo": "¡Tenemos buenas noticias!",
-  "mensaje": "Estamos preparando Control Financiero 2.5. Pronto disfrutarás de nuevas herramientas, mayor personalización y mejoras de seguridad. Gracias por confiar en nosotros.",
-  "tipo": "informacion",
+  "version": "2.5.0",
+  "canal": "beta",
+  "actualizacionDisponible": true,
+  "obligatoria": false,
+  "titulo": "¡Nueva actualización disponible!",
+  "descripcion": "Control Financiero 2.5 está en preparación. Esta es una simulación de actualización.",
+  "url": "",
+  "sha256": "",
   "fecha": "2026-12-19"
 }
