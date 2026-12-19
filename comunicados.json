@@ -1,8 +1,8 @@
 {
   "activo": true,
-  "id": "CF-003",
-  "titulo": "¡Prueba de notificación exitosa!",
-  "mensaje": "Control Financiero está probando su nuevo sistema de avisos en segundo plano.",
+  "id": "CF-004",
+  "titulo": "Prueba automática CF-004",
+  "mensaje": "Verificando las notificaciones sin abrir Control Financiero.",
   "tipo": "informacion",
-  "fecha": "2026-12-20"
+  "fecha": "2026-12-19"
 }
