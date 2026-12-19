@@ -1,0 +1,11 @@
+{
+  "version": "2.4.5",
+  "canal": "beta",
+  "actualizacionDisponible": false,
+  "obligatoria": false,
+  "titulo": "Nueva actualización disponible",
+  "descripcion": "Mejoras de conectividad, seguridad, privacidad y transparencia.",
+  "url": "",
+  "sha256": "",
+  "fecha": "2026-12-19"
+}
