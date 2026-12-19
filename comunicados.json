@@ -1,8 +1,8 @@
 {
   "activo": true,
-  "id": "CF-001",
-  "titulo": "¡Bienvenido a Control Financiero!",
-  "mensaje": "Esta es nuestra primera prueba de comunicación en línea. Tus datos financieros permanecen en tu dispositivo.",
+  "id": "CF-002",
+  "titulo": "¡Tenemos buenas noticias!",
+  "mensaje": "Estamos preparando Control Financiero 2.5. Pronto disfrutarás de nuevas herramientas, mayor personalización y mejoras de seguridad. Gracias por confiar en nosotros.",
   "tipo": "informacion",
   "fecha": "2026-12-19"
 }
