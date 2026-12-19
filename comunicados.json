@@ -1,7 +1,7 @@
 {
   "activo": true,
-  "id": "CF-005",
-  "titulo": "Prueba automática CF-005",
+  "id": "CF-006",
+  "titulo": "Prueba automática CF-006",
   "mensaje": "Verificando las notificaciones sin abrir Control Financiero.",
   "tipo": "informacion",
   "fecha": "2026-12-19"
