@@ -1,11 +1,11 @@
 {
   "version": "2.5.0",
-  "canal": "beta",
+  "canal": "estable",
   "actualizacionDisponible": true,
   "obligatoria": false,
-  "titulo": "¡Nueva actualización disponible!",
-  "descripcion": "Control Financiero 2.5 está en preparación. Esta es una simulación de actualización.",
-  "url": "",
-  "sha256": "",
-  "fecha": "2026-12-19"
+  "titulo": "¡Control Financiero 2.5.0 Estable disponible!",
+  "descripcion": "Control Financiero 2.5.0 Estable está disponible. Incluye una interfaz renovada, cuatro diseños, mejoras en movimientos, metas y estadísticas, widget y bloqueo de acceso con Android. Actualización voluntaria. Consulta el APK y su verificación SHA-256 en el canal oficial: https://github.com/andresbueno152-spec/Control-Financiero--oficial-/releases/tag/2.5.0 . Realiza una copia de seguridad antes de instalar.",
+  "url": "https://github.com/andresbueno152-spec/Control-Financiero--oficial-/releases/download/2.5.0/Control-Financiero-2.5.0.apk",
+  "sha256": "9bed54bf7bb5cf1859821f410d11368d96ed48a8c2caae353eb34d03ea4be338",
+  "fecha": "2026-12-21"
 }
