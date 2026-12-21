@@ -1,8 +1,8 @@
 {
   "activo": true,
-  "id": "CF-006",
-  "titulo": "Prueba automática CF-006",
-  "mensaje": "Verificando las notificaciones sin abrir Control Financiero.",
+  "id": "CF-250-LANZAMIENTO-20261221",
+  "titulo": "¡Control Financiero 2.5.0 ya está aquí!",
+  "mensaje": "¡La versión estable 2.5.0 de Control Financiero ya está disponible! Disfruta una interfaz renovada, cuatro diseños, bloqueo de acceso con Android, widget, mejoras en metas, movimientos y estadísticas, y centro de notificaciones. Descarga la actualización voluntaria desde nuestro canal oficial: https://github.com/andresbueno152-spec/Control-Financiero--oficial-/releases/tag/2.5.0 . Antes de actualizar, realiza una copia de seguridad e instala sobre tu aplicación actual sin desinstalarla. Si ya tienes la versión 2.5.0 estable, no necesitas volver a instalarla. ¡Gracias por confiar en Control Financiero!",
   "tipo": "informacion",
-  "fecha": "2026-12-19"
+  "fecha": "2026-12-21"
 }
